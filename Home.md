@@ -1,7 +1,21 @@
 # Squander: Pace University Spring 2022 Capstone Project
 ***
-## Project Description
+# Team Members
+<table style="border:solid;width: 100%">
+  <tr>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="300" /><br>Aakansha Agarwala<br><a href="#">aakansha.agarwala@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="300" /><br>Austin Blaise<br><a href="#">austin.blaise@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="300" /><br>Nicholas Wong<br><a href="#">nicholas.wong@pace.edu</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="300" /><br>Rajat Nagavkar<br><a href="#">rajat.nagavkar@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="300" /><br>Suryadeep Nallana<br><a href="#">suryadeep.nallana@pace.edu</a></td>
+  </tr>
+</table>
+
 ***
+
+## Project Description
 Our team's project for CS 691 at Pace University is a web application called "Squander". Squander is an application that allows users to manage waste by analyzing images to categorize types of waste and to plan waste management accordingly. The goal of this project is to make it easier to recycle waste after any kind of event or project.
 ***
 ## CS691, Spring 2022 Deliverables
@@ -9,4 +23,11 @@ Our team's project for CS 691 at Pace University is a web application called "Sq
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=A-TtzN0LYL8) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable1.mp4)<br>
 1a. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)<br>
 1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pdf)
+2. [Watch Deliverable 2 Presentation Video] | [Click here to download mp4 File]<br>
+2a. [Download Deliverable 2 Presentation Slides as PowerPoint]<br>
+2b. [View Deliverable 1 Presentation Slides as PDF]
+3. [Watch Deliverable 3 Presentation Video] | [Click here to download mp4 File]<br>
+3a. [Download Deliverable 3 Presentation Slides as PowerPoint]<br>
+3b. [View Deliverable 3 Presentation Slides as PDF]
+
 ***
