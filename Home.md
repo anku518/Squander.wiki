@@ -11,7 +11,7 @@ Our team's project for CS 691 at Pace University is a web application called "Sq
     <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Nicholas-Wong.jfif" width="300" /><br>Nicholas Wong<br><a href="#">nw27317n@pace.edu</a></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="300" /><br>Rajat Nagavkar<br><a href="#">rajat.nagavkar@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="300" /><br>Rajat Nagavkar<br><a href="#">rajat.nagavkar@pace.edu</a></td>
     <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep_Nallana.jpg" width="300" /><br>Suryadeep Nallana<br><a href="#">sn86843n@pace.edu</a></td>
   </tr>
 </table>
