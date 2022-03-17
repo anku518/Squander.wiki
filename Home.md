@@ -12,7 +12,7 @@ Our team's project for CS 691 at Pace University is a web application called "Sq
   </tr>
   <tr>
     <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="300" /><br>Rajat Nagavkar<br><a href="#">rajat.nagavkar@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep_Nallana.jpg" width="300" /><br>Suryadeep Nallana<br><a href="#">sn86843n@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep_Nallana.jpg" width="100" /><br>Suryadeep Nallana<br><a href="#">sn86843n@pace.edu</a></td>
   </tr>
 </table>
 
