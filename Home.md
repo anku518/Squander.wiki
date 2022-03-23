@@ -35,3 +35,7 @@ Our team's project for CS 691 at Pace University is a web application called "Sq
 3b. [View Deliverable 3 Presentation Slides as PDF]
 
 ***
+
+## Additional Project Artifacts
+### Squander Application Test Cases
+[View Test Cases PDF ](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20Test%20Cases.pdf)
