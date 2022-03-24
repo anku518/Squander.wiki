@@ -1,4 +1,4 @@
-# Squander: Pace University Spring 2022 Capstone Project
+# Squander - Pace University Capstone Project
 ***
 ## Project Description
 Our team's project for CS 691 at Pace University is a mobile application called "Squander". Squander is an application that aims to help users organize and plan the disposal of their waste. The goal of this project is to make it easier to recycle waste after any kind of event or project. App uses Machine Learning Algorithm to recognize waste from images taken from places such as households, construction sites, and public places to enable the user to distinguish recyclable waste and provide a way for its proper disposal. User can analyze what amount of waste he is producing so that they can minimize or recycle the waste in an efficient way. It also provides a mechanism to know individual contribution to environment protection and how its global impact can save our environment.
@@ -18,6 +18,7 @@ Our team's project for CS 691 at Pace University is a mobile application called 
 
 ***
 ## Project Design
+The front end of Squander is implemented using HTML, CSS, and Javascript. The backend of the Squander is implemented using Python. Swift and CoreML are used as their development toolkit. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
 ### Technologies Used
 <img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Technology_Used.png"><br>
 
