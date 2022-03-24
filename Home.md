@@ -28,8 +28,8 @@ Our team's project for CS 691 at Pace University is a mobile application called 
 1a. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)<br>
 1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pdf)
 2. [Watch Deliverable 2 Presentation Video] | [Click here to download mp4 File]<br>
-2a. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Deliverable_2.pptx)<br>
-2b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Deliverable_2.pdf)
+2a. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pptx)<br>
+2b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable_2.pdf)
 3. [Watch Deliverable 3 Presentation Video] | [Click here to download mp4 File]<br>
 3a. [Download Deliverable 3 Presentation Slides as PowerPoint]<br>
 3b. [View Deliverable 3 Presentation Slides as PDF]
