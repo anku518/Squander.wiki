@@ -7,9 +7,7 @@ Our team's project for CS 691 at Pace University is a mobile application called 
 <table style="border:solid;width: 100%">
   <tr>
     <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="250" /><br>Aakansha Agarwala<br><a href="#">aakansha.agarwala@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/redTree.jpeg" width="205" /><br>Austin Blaise<br><a href="#">austin.puthen@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/redTree_zoomed.jpeg" width="205" /><br>Austin Blaise<br><a href="#">austin.puthen@pace.edu</a></td>
-
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/redTree_zoom.jpeg" width="205" /><br>Austin Blaise<br><a href="#">austin.puthen@pace.edu</a></td>
     <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Nicholas-Wong.jfif" width="280" /><br>Nicholas Wong<br><a href="#">nw27317n@pace.edu</a></td>
   </tr>
   <tr>
