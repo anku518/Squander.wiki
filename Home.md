@@ -19,6 +19,7 @@ Our team's project for CS 691 at Pace University is a mobile application called 
 ***
 ## Project Design
 ### Technologies Used
+<img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Technology_Used.png"><br>
 
 ***
 
