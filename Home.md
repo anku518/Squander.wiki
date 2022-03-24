@@ -38,7 +38,7 @@ Our team's project for CS 691 at Pace University is a web application called "Sq
 
 ## Additional Project Artifacts
 ### Squander Application Test Cases
-[View Test Cases PDF ](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20Test%20Cases.pdf)
+[View Test Cases PDF ](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20Test%20Cases.xlsx)
 
 ### Squander Acceptance Criteria
 
