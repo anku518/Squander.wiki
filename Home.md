@@ -1,7 +1,7 @@
 # Squander: Pace University Spring 2022 Capstone Project
 ***
 ## Project Description
-Our team's project for CS 691 at Pace University is a web application called "Squander". Squander is an application that allows users to manage waste by analyzing images to categorize types of waste and to plan waste management accordingly. The goal of this project is to make it easier to recycle waste after any kind of event or project.
+Our team's project for CS 691 at Pace University is a mobile application called "Squander". Squander is an application that aims to help users organize and plan the disposal of their waste. The goal of this project is to make it easier to recycle waste after any kind of event or project. App uses Machine Learning Algorithm to recognize waste from images taken from places such as households, construction sites, and public places to enable the user to distinguish recyclable waste and provide a way for its proper disposal. User can analyze what amount of waste he is producing so that they can minimize or recycle the waste in an efficient way. It also provides a mechanism to know individual contribution to environment protection and how its global impact can save our environment.
 ***
 # Team Members
 <table style="border:solid;width: 100%">
