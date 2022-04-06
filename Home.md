@@ -31,9 +31,9 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pdf)
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/8fSEaf4FrRM) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.mp4)<br>
 2a. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pptx)<br>
-2b. [View Deliverable 1 Presentation Slides as PDF] (https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pdf)<br>
+2b. [View Deliverable 1 Presentation Slides as PDF] (https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pdf)
 3. [Deliverable 3 Technical Paper Draft]
-(https://github.com/anku518/Squander/blob/d66f0cf9053f86a0e672988b14261ae7d833f48b/ProjectDocs/Sprint%203/Deliverable3-Technical%20Paper.pdf)<br>
+(https://github.com/anku518/Squander/blob/d66f0cf9053f86a0e672988b14261ae7d833f48b/ProjectDocs/Sprint%203/Deliverable3-Technical%20Paper.pdf)
 3a. [Deliverable 3 Retrospective](https://github.com/anku518/Squander/blob/1dc37311ae4f7b4776195c76fd6625b4f7a369c1/ProjectDocs/Sprint%203/Deliverable3-Retrospective.pdf)
 
 ***
