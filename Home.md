@@ -32,9 +32,9 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/8fSEaf4FrRM) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.mp4)<br>
 2a. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pptx)<br>
 2b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pdf)
-3.[Deliverable 3 Technical Paper Draft (View as PDF)]<br>
-3a.[Download Technical Paper Draft as Word Document]<br>
-3b.[Deliverable 3 Retrospective]
+3.  [Deliverable 3 Technical Paper Draft (View as PDF)]<br>
+3a. [Download Technical Paper Draft as Word Document]<br>
+3b. [Deliverable 3 Retrospective]
 
 ***
 
