@@ -39,6 +39,9 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 1. [Sprint 1 Completed Task]
 2. [Sprint 2 Completed Task]
 3. [Sprint 3 Completed Task](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Sprint%203%20Completed%20Task.pdf)
+4. [Sprint 3 Completed Task]
+
+### Semester 1 Application Demo
 
 ***
 
