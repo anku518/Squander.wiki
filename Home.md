@@ -35,11 +35,11 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 3. [View Deliverable 3 Technical Paper Draft](https://github.com/anku518/Squander/blob/d66f0cf9053f86a0e672988b14261ae7d833f48b/ProjectDocs/Sprint%203/Deliverable3-Technical%20Paper.pdf)<br>
 3a. [Deliverable 3 Retrospective](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Deliverable3-Retrospective.pdf)<br>
 
-### Sprint Details
-1. [Sprint 1 Completed Task]
-2. [Sprint 2 Completed Task]
-3. [Sprint 3 Completed Task](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Sprint%203%20Completed%20Task.pdf)
-4. [Sprint 3 Completed Task]
+### Sprint Burndown Charts and Completed Tasks
+1. [Sprint 1 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
+2. [Sprint 2 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
+3. [Sprint 3 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
+4. [Sprint 4 Burndown and Completed Tasks]
 
 ### Semester 1 Application Demo
 
