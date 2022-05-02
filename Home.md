@@ -39,7 +39,7 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 2. [Sprint 2 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
-4. [Sprint 4 Burndown and Completed Tasks]
+4. [Sprint 4 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
 ### Semester 1 Application Demo
 
