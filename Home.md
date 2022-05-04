@@ -22,7 +22,11 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 ### Technologies Used
 <img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Technology_Used.png"><br>
 
+### Architecture
+<img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Squander_arch.png"><br>
+
 ***
+
 ## Squander Application Artifacts
 
 ### Application Manuals
