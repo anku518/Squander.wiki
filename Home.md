@@ -50,7 +50,7 @@ The front end of Squander is implemented using HTML, CSS, and Javascript. The ba
 3a. [Deliverable 3 Retrospective](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Deliverable3-Retrospective.pdf)<br>
 4. [Watch Deliverable 4 Presentation Video]() | [Click here to download mp4 File]()<br>
 4a. [Download Deliverable 4 Presentation Slides as PowerPoint]()<br>
-4b. [View Deliverable 4 Presentation Slides as PDF]()
+4b. [View Deliverable 4 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander_Deliverable%204.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
