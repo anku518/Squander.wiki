@@ -35,7 +35,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 
 ### Application Manuals
 #### Installation Manual
-[View Installation Manual as PDF]() | [Download Installation Manual as Word Document]()
+[View Installation Manual as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20-%20Installation%20Manual.pdf) | [Download Installation Manual as Word Document](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20-%20Installation%20Manual.docx)
 
 #### User Manual
 [View User Manual as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.pdf) | [Download User Manual as Word Document](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.docx)
@@ -52,7 +52,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 2b. [View Deliverable 2 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pdf)<br>
 3. [View Deliverable 3 Technical Paper Draft](https://github.com/anku518/Squander/blob/d66f0cf9053f86a0e672988b14261ae7d833f48b/ProjectDocs/Sprint%203/Deliverable3-Technical%20Paper.pdf)<br>
 3a. [Deliverable 3 Retrospective](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Deliverable3-Retrospective.pdf)<br>
-4. [Watch Deliverable 4 Presentation Video](https://youtu.be/mlfXMqUWwEE) | [Click here to download mp4 File]()<br>
+4. [Watch Deliverable 4 Presentation Video](https://youtu.be/mlfXMqUWwEE) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/SquanderFinalPresentation.mp4)<br>
 4a. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander_Deliverable%204.pptx)<br>
 4b. [View Deliverable 4 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander_Deliverable%204.pdf)
 
@@ -63,7 +63,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 4. [Sprint 4 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
 ### Semester 1 Application Demo
-[Watch Application Demo]() | [Click here to download mp4 File]()
+[Watch Application Demo](https://youtu.be/7GaYYc1LIcU) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander%20Demo%20Video.mp4)
 
 ***
 
