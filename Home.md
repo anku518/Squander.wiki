@@ -52,8 +52,8 @@ In the First half of the Semester, a design prototype of the app is developed, a
 2b. [View Deliverable 2 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Squander_Deliverable%202.pdf)<br>
 3. [View Deliverable 3 Technical Paper Draft](https://github.com/anku518/Squander/blob/d66f0cf9053f86a0e672988b14261ae7d833f48b/ProjectDocs/Sprint%203/Deliverable3-Technical%20Paper.pdf)<br>
 3a. [Deliverable 3 Retrospective](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Deliverable3-Retrospective.pdf)<br>
-4. [Watch Deliverable 4 Presentation Video]() | [Click here to download mp4 File]()<br>
-4a. [Download Deliverable 4 Presentation Slides as PowerPoint]()<br>
+4. [Watch Deliverable 4 Presentation Video](https://youtu.be/mlfXMqUWwEE) | [Click here to download mp4 File]()<br>
+4a. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander_Deliverable%204.pptx)<br>
 4b. [View Deliverable 4 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander_Deliverable%204.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
