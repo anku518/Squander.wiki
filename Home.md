@@ -18,11 +18,15 @@ Our team's project for CS 691 at Pace University is a mobile application called 
 
 ***
 ## Project Design
-The front end of Squander is implemented using HTML, CSS, and Javascript. The backend of the Squander is implemented using Python. Swift and CoreML are used as their development toolkit. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
+<img align = "center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Squander_Design.png" width="500"><br>
+
+The front end of Squander is an iOS App which is developed on the Xcode platform using swift as a programming language. The backend of the SymCheck is implemented using Python, with Django as its web framework. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.<br><br>
+In the First half of the Semester, a design prototype of the app is developed, and a machine learning model is trained to recognize recyclable waste items into the following categories: glass, plastic, metal, cardboard, paper, and thrash. Additionally, added AWS services to Squander List of technologies and initiated model deployment. By also, providing a way to integrate the model into the iOS app using CoreML tools. Used CoreML tools to convert models developed in Keras and TensorFlow to CoreML format.
+
 ### Technologies Used
 <img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Technology_Used.png"><br>
 
-### Architecture
+### Design Architecture
 <img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Squander_arch.png"><br>
 
 ***
