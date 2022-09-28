@@ -41,9 +41,8 @@ In the First half of the Semester, a design prototype of the app is developed, a
 [View User Manual as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.pdf) | [Download User Manual as Word Document](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.docx)
 
 ***
-
 ## CS691, Spring 2022 Deliverables
-### Presentation
+### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=A-TtzN0LYL8) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable1.mp4)<br>
 1a. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)<br>
 1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pdf)
@@ -64,6 +63,16 @@ In the First half of the Semester, a design prototype of the app is developed, a
 
 ### Semester 1 Application Demo
 [Watch Application Demo](https://youtu.be/7GaYYc1LIcU) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander%20Demo%20Video.mp4)
+
+***
+## CS692, Fall 2022 Deliverables
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 5 Presentation Video](https://www.youtube.com/watch?v=A-TtzN0LYL8) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable1.mp4)<br>
+1a. [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)<br>
+1b. [View Deliverable 5 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pdf)
+
+### Sprint Burndown Charts and Completed Tasks
+1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 
 ***
 
