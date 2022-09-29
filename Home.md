@@ -68,8 +68,8 @@ In the First half of the Semester, a design prototype of the app is developed, a
 ## CS692, Fall 2022 Deliverables
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 5 Presentation Video](https://www.youtube.com/watch?v=A-TtzN0LYL8) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable1.mp4)<br>
-1a. [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)<br>
-1b. [View Deliverable 5 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pdf)
+1a. [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Deliverable%205.pptx)<br>
+1b. [View Deliverable 5 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Deliverable%205.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
