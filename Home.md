@@ -72,7 +72,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 1b. [View Deliverable 5 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Deliverable%205.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
-1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
+1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.pdf)
 
 ***
 
