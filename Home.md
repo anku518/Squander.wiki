@@ -80,6 +80,10 @@ In the First half of the Semester, a design prototype of the app is developed, a
 ***
 
 ## Additional Project Artifacts
+### Product Personas
+[Persona 1](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Persona%201.pdf)<br>
+[Persona 2](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Persona2.pdf)<br>
+[Persona 3](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Persona3.pdf)
 ### Squander Application Test Cases
 [View Test Cases PDF ](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20Test%20Cases.xlsx)
 
