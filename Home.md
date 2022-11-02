@@ -6,13 +6,13 @@ Our team's project for CS 691 and CS 692 at Pace University is a mobile applicat
 # Team Members
 <table style="border:solid;width: 100%">
   <tr>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="250" /><br>Aakansha Agarwala<br><a href="#">aakansha.agarwala@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/redTree_zoom.jpeg" width="205" /><br>Austin Blaise<br><a href="#">austin.puthen@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Nicholas-Wong.jfif" width="280" /><br>Nicholas Wong<br><a href="#">nw27317n@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Aakansha-Agarwala.jpg" width="250" /><br>Aakansha Agarwala<br>(Project Manager/Scrum Master)<br><a href="#">aakansha.agarwala@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/redTree_zoom.jpeg" width="205" /><br>Austin Blaise<br>(Cloud Engineer)<br><a href="#">austin.puthen@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Nicholas-Wong.jfif" width="280" /><br>Nicholas Wong<br>(Machine Learning Engineer)<br><a href="#">nw27317n@pace.edu</a></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="250" /><br>Rajat Nagavkar<br><a href="#">rajat.nagavkar@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep_Nallana.jpg" width="250" /><br>Suryadeep Nallana<br><a href="#">sn86843n@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="250" /><br>Rajat Nagavkar<br>(iOS Developer)<br><a href="#">rajat.nagavkar@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep_Nallana.jpg" width="250" /><br>Suryadeep Nallana<br>(FullStack Developer/Quality Analyst)<br><a href="#">sn86843n@pace.edu</a></td>
   </tr>
 </table>
 
@@ -28,6 +28,9 @@ In the First half of the Semester, a design prototype of the app is developed, a
 
 ### Design Architecture
 <img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Squander_arch.png"><br>
+
+### Machine Learning Architecture
+<img align="center" src="https://github.com/anku518/Squander/blob/main/ProjectDocs/Miscellaneous/Squander_MLArch.png"><br>
 
 ***
 
@@ -74,9 +77,14 @@ In the First half of the Semester, a design prototype of the app is developed, a
 1a. [Download Deliverable 5 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Deliverable%205.pptx)<br>
 1b. [View Deliverable 5 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Deliverable%205.pdf)<br>
 1c. [View Deliverable 5 Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Sprint5.pdf)
+2. [Watch Deliverable 6 Presentation Video](https://www.youtube.com/watch?v=YymZQgizr2s) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable1.mp4)<br>
+2a. [Download Deliverable 6 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Squander_Deliverable%206.pptx)<br>
+2b. [View Deliverable 6 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Deliverable%205.pdf)<br>
+2c. [View Deliverable 6 Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Squander_Sprint5.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.pdf)
+2. [Sprint 6 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.pdf)
 
 ***
 
