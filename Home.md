@@ -67,6 +67,12 @@ In the First half of the Semester, a design prototype of the app is developed, a
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
 4. [Sprint 4 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
+### Sprint Committed/Completed Ratio and Velocity Chart
+1. [Sprint 1 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Sprint1VelocityChart.pdf)
+2. [Sprint 2 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%202/Sprint2VelocityChart.pdf)
+3. [Sprint 3 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%203/Sprint3VelocityChart.pdf)
+4. [Sprint 4 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Sprint4VelocityChart.pdf)
+
 ### Semester 1 Application Demo
 [Watch Application Demo](https://youtu.be/7GaYYc1LIcU) | [Click here to download mp4 File](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%204/Squander%20Demo%20Video.mp4)
 
