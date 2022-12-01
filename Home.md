@@ -44,7 +44,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 [View User Manual as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.pdf) | [Download User Manual as Word Document](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.docx)
 
 ### Technical Paper
-[View Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Squander_Sprint6_TechnicalPaper.pdf)
+[View Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Squander_Sprint7_TechnicalPaper.pdf)
 
 ***
 ## CS691, Spring 2022 Deliverables
@@ -90,7 +90,8 @@ In the First half of the Semester, a design prototype of the app is developed, a
 3. [Watch Deliverable 7 Presentation Video](https://www.youtube.com/watch?v=o8HRkO-kZeo)<br>
 3a. [Download Deliverable 7 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/_Squander_Deliverable%207.pptx)<br>
 3b. [View Deliverable 7 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/_Squander_Deliverable%207.pdf)<br>
-3c. [View Deliverable 6 Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Squander_Sprint6_TechnicalPaper.pdf)
+3c. [View Deliverable 7 Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Squander_Sprint7_TechnicalPaper.pdf)<br>
+3d. [Watch Deliverable 7 Demo](https://youtu.be/Ufo-IU6rywg)
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.pdf)
