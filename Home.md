@@ -96,10 +96,12 @@ In the First half of the Semester, a design prototype of the app is developed, a
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.pdf)
 2. [Sprint 6 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.pdf)
+3. [Sprint 7 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.pdf)
 
 ### Sprint Committed/Completed Ratio and Velocity Chart
 1. [Sprint 5 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5VelocityChart.pdf)
 2. [Sprint 6 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Sprint6VelocityChart.pdf)
+3. [Sprint 7 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Sprint7VelocityChart.pdf)
 
 ***
 
