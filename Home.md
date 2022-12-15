@@ -12,7 +12,7 @@ Our team's project for CS 691 and CS 692 at Pace University is a mobile applicat
   </tr>
   <tr>
     <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="250" /><br>Rajat Nagavkar<br>(iOS Developer)<br><a href="#">rajat.nagavkar@pace.edu</a></td>
-    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep_Nallana.jpg" width="250" /><br>Suryadeep Nallana<br>(FullStack Developer/Quality Analyst)<br><a href="#">sn86843n@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/anku518/Squander/blob/main/TeamPhotos/Suryadeep Nallana.jpg" width="250" /><br>Suryadeep Nallana<br>(FullStack Developer/Quality Analyst)<br><a href="#">sn86843n@pace.edu</a></td>
   </tr>
 </table>
 
