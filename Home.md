@@ -44,7 +44,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 [View User Manual as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.pdf) | [Download User Manual as Word Document](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander%20User%20Mannual.docx)
 
 ### Final Technical Paper
-[View FInal Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Squander%20Technical%20Paper_Sprint%208.pdf)
+[View Final Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Artifacts/Squander_Final_Technical%20Paper.pdf)
 
 ***
 ## CS691, Spring 2022 Deliverables
