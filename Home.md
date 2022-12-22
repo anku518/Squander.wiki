@@ -94,7 +94,7 @@ In the First half of the Semester, a design prototype of the app is developed, a
 3d. [Watch Deliverable 7 Demo](https://youtu.be/Ufo-IU6rywg)
 4. [Watch Deliverable 8 Presentation Video](https://youtu.be/pr1aVvmkaU0)<br>
 4a. [Download Deliverable 8 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Squander_Deliverable_8.pptx)<br>
-4b. [View Deliverable 8 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Squander_Deliverable_8.pptx)<br>
+4b. [View Deliverable 8 Presentation Slides as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Squander_Deliverable_8.pdf)<br>
 4c. [View Deliverable 8 Technical Paper as PDF](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Squander%20Technical%20Paper_Sprint%208.pdf)<br>
 4d. [Watch Deliverable 8 Demo](https://youtu.be/gmjmvxYY6-4)
 
@@ -102,13 +102,13 @@ In the First half of the Semester, a design prototype of the app is developed, a
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.pdf)
 2. [Sprint 6 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.pdf)
 3. [Sprint 7 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.pdf)
-4. [Sprint 8 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.pdf)
+4. [Sprint 8 Burndown and Completed Tasks](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Sprint8Burndown.pdf)
 
 ### Sprint Committed/Completed Ratio and Velocity Chart
 1. [Sprint 5 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%205/Sprint5VelocityChart.pdf)
 2. [Sprint 6 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%206/Sprint6VelocityChart.pdf)
 3. [Sprint 7 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Sprint7VelocityChart.pdf)
-4. [Sprint 8 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%207/Sprint7VelocityChart.pdf)
+4. [Sprint 8 Committed/Completed Ratio and Velocity Chart](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%208/Sprint8VelocityChart.pdf)
 
 ### Semester 2 Application Demo
 [Watch Application Demo](https://youtu.be/gmjmvxYY6-4)
